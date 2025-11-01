@@ -1,0 +1,260 @@
+/* General page setup */
+body {
+  font-family: "Georgia", serif;
+  background: linear-gradient(135deg, #fdfcfb, #e2d1c3);
+  color: #333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Banner Styling */
+#banner {
+  background: linear-gradient(90deg, #FF6600, #FFFFFF);
+  text-align: center;
+  padding: 50px 0;
+  color: white;
+  font-family: Georgia, serif;
+}
+
+#banner h1 {
+  margin: 0;
+  font-size: 2.5em;
+}
+
+#banner h2 {
+  margin: 5px 0 0 0;
+  font-weight: normal;
+}
+
+/* Photo Frame */
+#photo-frame {
+  text-align: center;
+  margin: 40px 0;
+}
+
+#photo-frame img {
+  border-radius: 50%;
+  border: 5px solid #FF6600;
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+/* Main Story Section */
+#story {
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/d/d9/Edwin_Sifuna.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-blend-mode: lighten;
+  background-color: rgba(255,255,255,0.85);
+  padding: 30px;
+  border-radius: 15px;
+  max-width: 800px;
+  margin: 40px auto;
+}
+
+#story p {
+  font-size: 1.1em;
+  margin-bottom: 20px;
+  text-align: justify;
+  color: #444;
+}
+
+#schoolStory {
+  display: none;
+}
+
+/* Achievements Section */
+#achievements {
+  background-image: url('https://pbs.twimg.com/media/ExXfYpRXMAIqUoR.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-blend-mode: lighten;
+  background-color: rgba(249,249,249,0.85);
+  margin-top: 25px;
+  padding: 20px;
+  border-radius: 12px;
+  border-left: 5px solid #FF6600;
+  display: none;
+}
+
+#achievements h3 {
+  margin-bottom: 15px;
+  color: #FF6600;
+}
+
+#achievements ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+#achievements li {
+  padding: 8px 0;
+  font-size: 1.05em;
+}
+
+/* Achievement Photo Section */
+#achievement-photo {
+  text-align: center;
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/d/d9/Edwin_Sifuna.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-blend-mode: lighten;
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 30px;
+  margin: 30px auto;
+  border-radius: 15px;
+  max-width: 800px;
+}
+
+#achievement-photo h3 {
+  color: #FF6600;
+  margin-bottom: 20px;
+}
+
+#achievement-photo img {
+  border-radius: 50%;
+  border: 5px solid #FF6600;
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+/* Quotes Section */
+#quotes {
+  background-image: url('https://cdn.standardmedia.co.ke/images/monday/sifuna_speaking.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-blend-mode: lighten;
+  background-color: rgba(255, 229, 204, 0.85);
+  padding: 40px 20px;
+  text-align: center;
+  font-style: italic;
+  border-left: 5px solid #FF6600;
+  margin: 40px auto;
+  max-width: 800px;
+  border-radius: 10px;
+  transition: background 0.3s ease;
+}
+
+#quotes p {
+  font-size: 1.2em;
+  margin: 20px 0;
+}
+
+/* Timeline Section */
+#timeline {
+  background-image: url('https://www.standardmedia.co.ke/images/thursday/sifuna.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-blend-mode: lighten;
+  background-color: rgba(255,255,255,0.85);
+  max-width: 800px;
+  margin: 40px auto;
+  padding-left: 20px;
+  border-left: 3px solid #FF6600;
+  font-family: Arial, sans-serif;
+  border-radius: 12px;
+}
+
+.timeline-item {
+  position: relative;
+  margin: 30px 0;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -12px;
+  top: 0;
+  width: 20px;
+  height: 20px;
+  background: #FF6600;
+  border-radius: 50%;
+}
+
+.timeline-item span.year {
+  font-weight: bold;
+  color: #FF6600;
+}
+
+/* Read More Button */
+#continueBtn {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  font-size: 1em;
+  background-color: #FF6600;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#continueBtn:hover {
+  background-color: #cc5200;
+}
+
+/* Additional Facts Section */
+#additional-facts {
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/d/d9/Edwin_Sifuna.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-blend-mode: lighten;
+  background-color: rgba(255,248,240,0.85);
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  border-left: 5px solid #FF6600;
+  border-radius: 10px;
+  font-family: Georgia, serif;
+}
+
+#additional-facts h2 {
+  text-align: center;
+  color: #FF6600;
+  margin-bottom: 20px;
+}
+
+#additional-facts ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+#additional-facts li {
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+/* Responsive Adjustments */
+@media screen and (max-width: 600px) {
+  #photo-frame img,
+  #achievement-photo img {
+  width: 250px;
+  height: 250px;
+
+  }
+
+  #story, #achievements, #quotes, #timeline, #additional-facts, #achievement-photo {
+    padding: 20px;
+    margin: 20px 10px;
+  }
+
+  #banner h1 {
+    font-size: 2em;
+  }
+
+  #banner h2 {
+    font-size: 1em;
+  }
+}

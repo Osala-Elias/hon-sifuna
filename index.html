@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hon. Edwin Sifuna – ODM Secretary General</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Banner Styling */
+    #banner {
+      background: linear-gradient(90deg, #FF6600, #FFFFFF);
+      text-align: center;
+      padding: 50px 0;
+      color: white;
+      font-family: Georgia, serif;
+    }
+
+    #banner h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    #banner h2 {
+      margin: 5px 0 0 0;
+      font-weight: normal;
+    }
+
+    /* Story Section */
+    #story {
+      background-image: url('mentor1.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-blend-mode: lighten;
+      background-color: rgba(255,255,255,0.85);
+      padding: 30px;
+      border-radius: 15px;
+      max-width: 800px;
+      margin: 40px auto;
+    }
+
+    #story p {
+      font-size: 1.1em;
+      margin-bottom: 20px;
+      text-align: justify;
+      color: #444;
+    }
+
+    #schoolStory {
+      display: none;
+    }
+
+    /* Achievements Section */
+    #achievements {
+      background-image: url('mentor3.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-blend-mode: lighten;
+      background-color: rgba(249,249,249,0.85);
+      margin-top: 25px;
+      padding: 20px;
+      border-radius: 12px;
+      border-left: 5px solid #FF6600;
+      display: none;
+    }
+
+    #achievements h3 {
+      margin-bottom: 15px;
+      color: #FF6600;
+    }
+
+    #achievements ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    #achievements li {
+      padding: 8px 0;
+      font-size: 1.05em;
+    }
+
+    /* Achievement Photo Section */
+    #achievement-photo {
+      text-align: center;
+      background-image: url('sifuna.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-blend-mode: lighten;
+      background-color: rgba(255, 255, 255, 0.85);
+      padding: 30px;
+      margin: 30px auto;
+      border-radius: 15px;
+      max-width: 800px;
+    }
+
+    #achievement-photo h3 {
+      color: #FF6600;
+      margin-bottom: 20px;
+    }
+
+    #achievement-photo img {
+      border-radius: 50%;
+      border: 5px solid #FF6600;
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    }
+
+    /* Read More Button */
+    #continueBtn {
+      display: block;
+      margin: 20px auto;
+      padding: 10px 20px;
+      font-size: 1em;
+      background-color: #FF6600;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #continueBtn:hover {
+      background-color: #cc5200;
+    }
+
+    /* Quotes Section */
+    #quotes {
+      background-image: url('mentor4.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-blend-mode: lighten;
+      background-color: rgba(255, 229, 204, 0.85);
+      padding: 40px 20px;
+      text-align: center;
+      font-style: italic;
+      border-left: 5px solid #FF6600;
+      margin: 40px auto;
+      max-width: 800px;
+      border-radius: 10px;
+      transition: background 0.3s ease;
+    }
+
+    #quotes p {
+      font-size: 1.2em;
+      margin: 20px 0;
+    }
+
+    /* Timeline Section */
+    #timeline {
+      background-image: url('mentor.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-blend-mode: lighten;
+      background-color: rgba(255,255,255,0.85);
+      max-width: 800px;
+      margin: 40px auto;
+      padding-left: 20px;
+      border-left: 3px solid #FF6600;
+      font-family: Arial, sans-serif;
+      border-radius: 12px;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin: 30px 0;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -12px;
+      top: 0;
+      width: 20px;
+      height: 20px;
+      background: #FF6600;
+      border-radius: 50%;
+    }
+
+    .timeline-item span.year {
+      font-weight: bold;
+      color: #FF6600;
+    }
+
+    /* Additional Facts Section */
+    #additional-facts {
+      background-image: url('mentor3.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-blend-mode: lighten;
+      background-color: rgba(255,248,240,0.85);
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 20px;
+      border-left: 5px solid #FF6600;
+      border-radius: 10px;
+      font-family: Georgia, serif;
+    }
+
+    #additional-facts h2 {
+      text-align: center;
+      color: #FF6600;
+      margin-bottom: 20px;
+    }
+
+    #additional-facts ul {
+      list-style-type: disc;
+      padding-left: 20px;
+    }
+
+    #additional-facts li {
+      margin-bottom: 12px;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ODM-themed Header -->
+  <header id="banner">
+    <h1>Hon. Edwin Watenya Sifuna</h1>
+    <h2>Secretary General, Orange Democratic Movement (ODM)</h2>
+  </header>
+
+  <!-- Main Biography Section -->
+  <section id="story">
+    <p>
+      <strong>Hon. Edwin Watenya Sifuna</strong> is a distinguished Kenyan lawyer, politician, and advocate for good governance.  
+      He serves as the <strong>Secretary General of the Orange Democratic Movement (ODM)</strong> and is also the current <strong>Senator for Nairobi County</strong>.
+    </p>
+
+    <p id="schoolStory">
+      Born and raised in Western Kenya, Edwin Sifuna’s journey has been shaped by resilience, education, and service.  
+      He studied law at the <strong>University of Nairobi</strong>, later joining the <strong>Kenya School of Law</strong> where he earned his qualification as an advocate.  
+      His early passion for justice and equality led him into politics, where he has consistently championed youth empowerment, transparency, and integrity in leadership.  
+      As ODM’s Secretary General, Sifuna is known for his eloquence, firm leadership, and commitment to progressive politics in Kenya.  
+      Beyond politics, he continues to inspire many young Kenyans through mentorship and advocacy for democratic values.
+    </p>
+
+    <div id="achievements">
+      <h3>Public Life & Achievements</h3>
+      <ul>
+        <li>✅ Elected as <strong>Senator for Nairobi County</strong> in 2022.</li>
+        <li>✅ Serves as <strong>Secretary General of ODM</strong>, leading key party reforms and communications.</li>
+        <li>✅ Advocated for <strong>youth inclusion</strong> in politics and national development programs.</li>
+        <li>✅ Promoted initiatives that strengthen <strong>transparency and accountability</strong> in governance.</li>
+        <li>✅ Active contributor in debates on <strong>constitutional reform</strong> and rule of law.</li>
+      </ul>
+
+      <p>
+        Hon. Sifuna’s vision for Kenya is one where leadership is rooted in honesty, opportunity, and service.  
+        His work continues to reflect a deep belief in democracy, equality, and a brighter future for all Kenyans.
+      </p>
+    </div>
+
+    <!-- Achievement Photo Section -->
+   <section id="achievement-photo">
+  <h3>Hon. Edwin Sifuna</h3>
+  <img src="mentor5.jpg" alt="Hon. Edwin Sifuna">
+</section>
+
+
+    <button id="continueBtn">Read More</button>
+  </section>
+
+  <!-- Quotes Section -->
+  <section id="quotes">
+    <h2>Notable Quotes</h2>
+    <p>"Democracy is not given; it is earned through hard work and unity." – Hon. Edwin Sifuna</p>
+    <p>"Youth are the backbone of Kenya's future; their inclusion is non-negotiable." – Hon. Edwin Sifuna</p>
+    <p>"Leadership must be rooted in integrity, honesty, and service to the people." – Hon. Edwin Sifuna</p>
+  </section>
+
+  <!-- Political Timeline Section -->
+  <section id="timeline">
+    <h2>Political Journey</h2>
+    <div class="timeline-item">
+      <span class="year">1982</span>
+      <p>Born on 22 May in Mumias, Kakamega County.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="year">2006</span>
+      <p>Graduated with Bachelor of Laws (LLB) from University of Nairobi.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="year">2007</span>
+      <p>Completed Postgraduate Diploma at Kenya School of Law.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="year">2008</span>
+      <p>Admitted as advocate; began legal career as Managing Partner at E. Sifuna & Associates Advocates, Nairobi.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="year">2016</span>
+      <p>Appointed Acting Secretary General of ODM Party.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="year">2018</span>
+      <p>Formally confirmed as Secretary General of ODM at National Delegates Convention; oversees party administrative functions.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="year">2022</span>
+      <p>Elected Senator for Nairobi City County; serves as Deputy Minority Whip and active on legislative matters and county oversight.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="year">2024+</span>
+      <p>Recognized among best-performing Senators with 70%+ approval ratings; no immediate intention to vie for Nairobi Governor position.</p>
+    </div>
+  </section>
+
+  <!-- Additional Facts Section -->
+  <section id="additional-facts">
+    <h2>Additional Facts</h2>
+    <ul>
+      <li>Born on 22 May 1982 in Mumias, Kakamega County.</li>
+      <li>Education: Bachelor of Laws (LLB) from University of Nairobi (~2006) and Postgraduate Diploma from Kenya School of Law (2007); admitted as advocate in 2008.</li>
+      <li>Before full-time politics: Managing Partner at E. Sifuna & Associates Advocates, Nairobi, and held earlier legal & administrative roles.</li>
+      <li>Became SG of ODM in acting capacity around 2016, formally confirmed in 2018 at the National Delegates Convention.</li>
+      <li>As SG, oversees party’s administrative functions and organizational structure.</li>
+      <li>Elected Senator for Nairobi City County in 2022 general election.</li>
+      <li>Serves as Deputy Minority Whip; active on legislative matters and county oversight.</li>
+      <li>Survey ranked him among best-performing Senators in Kenya with 70%+ approval ratings.</li>
+      <li>No immediate intention to vie for Nairobi Governor position, focusing on Senate role.</li>
+      <li>SG role at ODM is not salaried; remuneration only for secretariat staff.</li>
+      <li>Strong advocate for youth and women empowerment; champions “He for She” project and waives legal fees for youth/women groups.</li>
+      <li>Comes from Catholic background; married with a daughter.</li>
+      <li>Emphasizes “the people are more powerful than the leaders.”</li>
+      <li>Political lineage: Related to late Lawrence Sifuna (uncle), among Kenya’s “seven bearded sisters” challenging single-party rule in the 1980s.</li>
+    </ul>
+  </section>
+
+  <script src="script.js"></script>
+  <script>
+    // Show hidden sections on "Read More"
+    document.getElementById('continueBtn').addEventListener('click', function() {
+      document.getElementById('schoolStory').style.display = 'block';
+      document.getElementById('achievements').style.display = 'block';
+      this.style.display = 'none';
+    });
+  </script>
+</body>
+</html>
